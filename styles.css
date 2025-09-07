@@ -1,0 +1,212 @@
+/* Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap');
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  font-family: 'Montserrat', sans-serif;
+  background-color: #0f172a;
+  color: #eeeeee;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2rem 4rem;
+}
+
+.logo {
+  height: 40px;
+}
+
+.navigation ul {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+}
+
+.navigation a {
+  text-decoration: none;
+  color: #eeeeee;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.navigation a:hover {
+  color: #00adb5;
+}
+
+/* Divider */
+hr {
+  border: none;
+  height: 1px;
+  background-color: #eeeeee;
+  opacity: 0.1;
+  margin: 0 4rem;
+}
+
+/* Hero Section */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6rem 4rem;
+  min-height: 100vh;
+  position: relative;
+  background-color: #0f172a;
+}
+
+.heroText {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-width: 600px;
+  position: relative;
+}
+
+.name {
+  font-size: 3.5rem;
+  font-weight: 700;
+  color: #eeeeee;
+  margin-bottom: 1rem;
+}
+
+.title {
+  font-size: 5rem;
+  font-weight: 700;
+  color: #00adb5;
+  margin-top: 1rem;
+}
+
+.arrow {
+  position: absolute;
+  left: -80px;
+  top: 0;
+  width: 120px;
+}
+
+.heroImage img {
+  max-width: 450px;
+  height: auto;
+}
+
+/* Responsive Hero */
+@media (max-width: 1023px) {
+  header {
+    margin-left: 1rem;
+    margin-right: 1rem;
+  }
+  .hero {
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+  }
+  .heroImg {
+    width: 400px;
+  }
+  .name,
+  .title {
+    font-size: 2rem;
+  }
+  .arrow {
+    display: none;
+  }
+  .aboutMe {
+    flex-direction: column-reverse;
+    align-items: center;
+    gap: 2rem;
+  }
+  .textContainer {
+    align-items: center;
+    margin: 0rem 5rem;
+    gap: 1rem;
+  }
+  .aboutName,
+  .aboutTitle {
+    font-size: 2rem;
+  }
+  .light {
+    width: 60px;
+  }
+  .aboutMeImg {
+    width: 400px;
+  }
+  .works {
+    padding: 0;
+  }
+  .worksContainer {
+    padding: 5rem 0rem;
+    gap: 3rem;
+  }
+  .projectTitle {
+    margin-left: 1rem;
+  }
+  .works ul {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  .contactContainer {
+    margin: 10rem 5rem;
+    gap: 2rem;
+  }
+  .contact {
+    flex-direction: column;
+    gap: 1rem;
+    margin-right: 0;
+  }
+}               
+.emailAndPhone a {
+  color: #ffffff; /* white */
+  text-decoration: none; /* removes underline */
+  font-weight: bold;
+}
+.emailAndPhone a:hover {
+  color: #00adb5; /* or any accent color you like */
+  text-decoration: underline;
+}
+.worksList li {
+  flex: 1 1 250px;
+  max-width: 300px;
+  border-radius: 16px;
+  background-color: rgba(57, 62, 70, 0.5);
+  backdrop-filter: blur(4px);
+  padding: 1rem;
+  transition: transform 0.25s, border 0.25s;
+  text-align: center;
+  border: 2px solid #eeeeee; /* white border */
+}
+
+.worksList li:hover {
+  transform: scale(1.05);
+  border-color: #00adb5; /* accent color on hover */
+}
+.myWorksHeader {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.profilePic {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #00adb5;
+}
+
+.myWorksTitle {
+  font-size: 3rem;
+  color: #eeeeee;
+  font-weight: bold;
+  margin: 0;
+}
